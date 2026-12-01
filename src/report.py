@@ -417,9 +417,14 @@ def section_accuracy(res):
     acc = res.get("acc")
     if acc is not None and len(acc) > 0:
         for _, r in acc.iterrows():
-            lines.append(f"- {r['country']}: 라벨 {int(r['n_labeled'])}개, 언어 일치율 {pct(r['lang_accuracy'])}, "
-                         f"외국어 여부 일치율 {pct(r['foreign_accuracy'])}, "
-                         f"외국어 정밀도 {pct(r['foreign_precision'])}, 재현율 {pct(r['foreign_recall'])}")
+            line = (f"- {r['country']}: 라벨 {int(r['n_labeled'])}개, 언어 일치율 {pct(r['lang_accuracy'])}, "
+                    f"외국어 여부 일치율 {pct(r['foreign_accuracy'])}, ")
+            # 표본에 외국어 영상이 없으면 정밀도·재현율을 계산할 수 없음 (값이 NaN)
+            if pd.isna(r["foreign_precision"]) and pd.isna(r["foreign_recall"]):
+                line += "외국어 정밀도·재현율은 표본에 외국어 영상이 없어 계산 불가"
+            else:
+                line += f"외국어 정밀도 {pct(r['foreign_precision'])}, 재현율 {pct(r['foreign_recall'])}"
+            lines.append(line)
     else:
         lines.append("- 아직 수동 라벨이 없다. `results/lang_sample_US.csv`, `results/lang_sample_CA.csv`의 manual_label 칸에 "
                      "언어 코드(en, fr, ko, zh, ar, unknown …)를 채운 뒤 `python run_all.py`를 다시 실행하면 여기에 정확도가 표시된다.")
