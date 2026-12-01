@@ -1,0 +1,39 @@
+﻿language_group,english_ability,estimate,moe,share,share_lep
+Total,total,305924019,20249,,
+English only,total,239331713,177245,0.7823240351716222,0.0
+Spanish,total,41017620,115992,0.1340778018479157,0.6334843976542277
+Spanish,very_well,24582694,93271,,
+Spanish,less_than_very_well,16434926,92583,,
+"French, Haitian, or Cajun",total,2088825,44226,0.006827920889729159,0.02297143872528566
+"French, Haitian, or Cajun",very_well,1492861,34959,,
+"French, Haitian, or Cajun",less_than_very_well,595964,19033,,
+German or other West Germanic languages,total,1423632,26360,0.004653547650993693,0.010614255216922648
+German or other West Germanic languages,very_well,1148259,23206,,
+German or other West Germanic languages,less_than_very_well,275373,10719,,
+"Russian, Polish, or other Slavic languages",total,2038191,37825,0.006662409204293306,0.03048463220061753
+"Russian, Polish, or other Slavic languages",very_well,1247307,28980,,
+"Russian, Polish, or other Slavic languages",less_than_very_well,790884,17483,,
+Other Indo-European languages,total,5770840,63543,0.01886363816369711,0.069787437757035
+Other Indo-European languages,very_well,3960296,45164,,
+Other Indo-European languages,less_than_very_well,1810544,32549,,
+Korean,total,1095161,25670,0.0035798464062411525,0.02186754816536349
+Korean,very_well,527836,14944,,
+Korean,less_than_very_well,567325,16907,,
+"Chinese (incl. Mandarin, Cantonese)",total,3462091,37384,0.011316832889803268,0.07280416301532992
+"Chinese (incl. Mandarin, Cantonese)",very_well,1573282,25179,,
+"Chinese (incl. Mandarin, Cantonese)",less_than_very_well,1888809,28674,,
+Vietnamese,total,1498874,32185,0.0048994976102219685,0.033673383841430454
+Vietnamese,very_well,625262,17777,,
+Vietnamese,less_than_very_well,873612,22769,,
+Tagalog (incl. Filipino),total,1746344,35734,0.005708423960002957,0.020637037245465614
+Tagalog (incl. Filipino),very_well,1210943,26831,,
+Tagalog (incl. Filipino),less_than_very_well,535401,18990,,
+Other Asian and Pacific Island languages,total,3036937,49619,0.009927095655735354,0.04285553773277091
+Other Asian and Pacific Island languages,very_well,1925106,37105,,
+Other Asian and Pacific Island languages,less_than_very_well,1111831,23653,,
+Arabic,total,1227768,39221,0.00401331024616279,0.01759429410498389
+Arabic,very_well,771307,28007,,
+Arabic,less_than_very_well,456461,19246,,
+Other and unspecified languages,total,2186023,39042,0.0071456403035813935,0.02322587434056714
+Other and unspecified languages,very_well,1583458,32812,,
+Other and unspecified languages,less_than_very_well,602565,19490,,

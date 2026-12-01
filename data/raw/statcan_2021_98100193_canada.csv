@@ -1,0 +1,332 @@
+﻿member_id,parent_id,language,pop_all_ages,pop_0_4,neither_all_ages,neither_0_4
+1,0,Total - Language spoken most often at home,36620955,1829990,673100,85970
+2,1,Single responses,35057615,1744015,669105,85465
+3,2,Official languages,30421055,1523880,0,0
+4,3,English,23376200,1178175,0,0
+5,3,French,7044855,345710,0,0
+6,2,Non-official languages,4636560,220135,669105,85465
+7,6,Indigenous languages,85835,8230,5520,2985
+8,7,Algonquian languages,50135,4050,1750,840
+9,8,Blackfoot,980,20,10,0
+10,8,Cree-Innu languages,38255,3395,1450,795
+11,10,Atikamekw,4340,515,255,145
+12,10,Cree languages,26695,2225,850,475
+13,12,Ililimowin (Moose Cree),55,0,5,0
+14,12,Inu Ayimun (Southern East Cree),565,40,20,10
+15,12,Iyiyiw-Ayimiwin (Northern East Cree),2545,250,205,115
+16,12,Nehinawewin (Swampy Cree),665,15,20,0
+17,12,Nehiyawewin (Plains Cree),1455,60,35,10
+18,12,Nihithawiwin (Woods Cree),830,30,20,10
+19,12,"Cree, n.o.s.",20580,1830,550,330
+20,10,Innu (Montagnais),6710,610,315,165
+21,10,Naskapi,505,50,30,15
+22,8,Eastern Algonquian languages,2645,135,40,10
+23,22,Mi'kmaq,2590,135,40,10
+24,22,Wolastoqewi (Malecite),55,5,0,0
+25,8,Ojibway-Potawatomi languages,8250,495,250,30
+26,25,Anicinabemowin (Algonquin),230,10,10,0
+27,25,Oji-Cree,4540,340,125,20
+28,25,Ojibway languages,3480,150,120,10
+29,28,Anishinaabemowin (Chippewa),145,10,5,5
+30,28,Daawaamwin (Odawa),20,0,0,0
+31,28,Saulteau (Western Ojibway),395,0,15,0
+32,28,"Ojibway, n.o.s.",2920,130,95,10
+33,8,"Algonquian languages, n.i.e.",0,0,0,0
+34,7,Athabaskan languages,7255,455,170,60
+35,34,Northern Athabaskan languages,7235,455,165,55
+36,35,Dakelh (Carrier),220,5,0,0
+37,35,Dane-zaa (Beaver),30,5,0,0
+38,35,"Dene, n.o.s.",5260,385,85,35
+39,35,Gwich'in,35,0,0,0
+40,35,Slavey-Hare languages,705,15,20,0
+41,40,Deh Gah Ghotie Zhatie (South Slavey),200,5,5,0
+42,40,Satuotine Yati (North Slavey),110,5,5,0
+43,40,"Slavey, n.o.s.",390,5,5,0
+44,35,Tahltan languages,10,0,0,0
+45,44,Kaska (Nahani),5,0,0,0
+46,44,Tahltan,5,0,0,0
+47,35,Tlicho (Dogrib),755,35,50,10
+48,35,Tse'khene (Sekani),0,0,0,0
+49,35,Tsilhqot'in (Chilcotin),165,0,5,0
+50,35,Tsuu T'ina (Sarsi),0,0,0,0
+51,35,Tutchone languages,10,0,0,0
+52,51,Northern Tutchone,5,0,0,0
+53,51,Southern Tutchone,5,0,0,0
+54,51,"Tutchone, n.o.s.",0,0,0,0
+55,35,Wetsuwet'en-Babine,40,5,5,5
+56,34,Tlingit,10,0,5,0
+57,34,"Athabaskan languages, n.i.e.",15,0,0,0
+58,7,Haida,5,0,0,0
+59,7,Inuktut (Inuit) languages,27300,3665,3570,2080
+60,59,Inuinnaqtun (Inuvialuktun),145,0,15,0
+61,60,Inuinnaqtun,100,0,10,0
+62,60,Inuvialuktun,45,0,0,0
+63,59,Inuktitut,27145,3665,3555,2080
+64,59,"Inuktut (Inuit) languages, n.i.e.",10,0,0,0
+65,7,Iroquoian languages,100,15,0,0
+66,65,Cayuga,15,10,0,0
+67,65,Mohawk,65,5,0,0
+68,65,Oneida,20,0,0,0
+69,65,"Iroquoian languages, n.i.e.",0,0,0,0
+70,7,Ktunaxa (Kutenai),5,0,0,0
+71,7,Michif,155,0,0,0
+72,7,Salish languages,255,15,0,0
+73,72,Halkomelem,50,5,0,0
+74,72,Lillooet,40,5,0,0
+75,72,Ntlakapamux (Thompson),30,0,0,0
+76,72,Secwepemctsin (Shuswap),80,0,0,0
+77,72,Squamish,10,0,0,0
+78,72,Straits,30,0,0,0
+79,72,Syilx (Okanagan),15,0,0,0
+80,72,"Salish languages, n.i.e.",5,0,0,0
+81,7,Siouan languages,240,10,5,0
+82,81,Assiniboine,10,0,0,0
+83,81,Dakota,125,5,0,0
+84,81,Stoney,90,5,5,0
+85,81,"Siouan languages, n.i.e.",15,0,0,0
+86,7,Tsimshian languages,215,10,5,0
+87,86,Gitxsan (Gitksan),125,5,0,0
+88,86,Nisga'a,80,5,5,0
+89,86,Tsimshian,15,5,5,0
+90,7,Wakashan languages,70,5,0,0
+91,90,Haisla,10,0,0,0
+92,90,Heiltsuk,5,0,0,0
+93,90,Kwak'wala (Kwakiutl),20,0,0,0
+94,90,Nuu-chah-nulth (Nootka),25,0,0,0
+95,90,"Wakashan languages, n.i.e.",5,5,0,0
+96,7,"Indigenous languages, n.i.e.",20,0,5,0
+97,7,"Indigenous languages, n.o.s.",85,0,0,0
+98,6,Non-Indigenous languages,4550725,211905,663580,82480
+99,98,Afro-Asiatic languages,395835,28535,47915,11465
+100,99,Berber languages,11295,905,525,335
+101,100,Kabyle,10175,800,405,290
+102,100,Tamazight,835,75,60,30
+103,100,"Berber languages, n.i.e.",280,25,65,15
+104,99,Chadic languages,835,90,85,35
+105,104,Hausa,635,80,75,35
+106,104,Mina,200,10,10,0
+107,99,Coptic,545,20,55,5
+108,99,Cushitic languages,30370,2670,3935,950
+109,108,Bilen,1650,215,235,75
+110,108,Oromo,3895,445,420,135
+111,108,Somali,24410,1975,3210,730
+112,108,"Cushitic languages, n.i.e.",420,45,70,10
+113,99,Semitic languages,352790,24845,43310,10140
+114,113,Amharic,14030,760,835,210
+115,113,Arabic,285915,20250,34955,8575
+116,113,Aramaic languages,20740,1120,4330,360
+117,116,Assyrian Neo-Aramaic,12935,690,2540,220
+118,116,Chaldean Neo-Aramaic,6585,365,1560,115
+119,116,"Aramaic, n.o.s.",1225,70,230,25
+120,113,Harari,685,15,55,0
+121,113,Hebrew,8515,535,315,170
+122,113,Maltese,795,0,20,0
+123,113,Tigrigna,21860,2140,2765,810
+124,113,"Semitic languages, n.i.e.",250,25,40,10
+125,98,Austro-Asiatic languages,127735,3440,26975,1270
+126,125,Khmer (Cambodian),10650,285,2610,120
+127,125,Vietnamese,116785,3130,24335,1145
+128,125,"Austro-Asiatic languages, n.i.e",295,20,30,5
+129,98,Austronesian languages,326250,5180,5060,700
+130,129,Bikol,760,10,5,0
+131,129,"Bisaya, n.o.s.",4120,55,50,10
+132,129,Cebuano,10200,145,95,25
+133,129,Fijian,200,5,15,0
+134,129,Hiligaynon,5020,75,60,5
+135,129,Ilocano,18345,205,430,30
+136,129,Indonesian,4155,130,235,35
+137,129,Kankanaey,580,5,10,0
+138,129,Kinaray-a,320,10,5,5
+139,129,Malagasy languages,725,35,15,5
+140,139,Merina,330,10,10,0
+141,139,"Malagasy, n.o.s.",395,20,5,5
+142,129,Malay,280,15,25,5
+143,129,"Pampangan (Kapampangan, Pampango)",3030,40,70,5
+144,129,Pangasinan,685,5,15,0
+145,129,"Tagalog (Pilipino, Filipino)",275045,4305,3765,520
+146,129,Waray-Waray,680,10,30,5
+147,129,"Austronesian languages, n.i.e.",2100,125,225,40
+148,98,Creole languages,35200,745,2090,145
+149,148,Haitian Creole,22615,385,1685,85
+150,148,Jamaican English Creole,300,0,0,0
+151,148,Krio,360,10,10,0
+152,148,Morisyen,3640,35,70,0
+153,148,Sango,295,35,60,15
+154,148,"Creole, n.o.s.",7120,255,240,35
+155,148,"Creole languages, n.i.e.",875,15,25,5
+156,98,Dravidian languages,169705,10850,14160,3290
+157,156,Kannada,3060,285,140,110
+158,156,Malayalam,35390,3375,1705,1195
+159,156,Tamil,112335,5545,11410,1400
+160,156,Telugu,18465,1605,870,575
+161,156,Tulu,245,20,20,15
+162,156,"Dravidian languages, n.i.e.",210,10,15,5
+163,98,Georgian,1335,80,265,35
+164,98,Hmong-Mien languages,220,5,50,5
+165,98,Indo-European languages,2264155,115285,284800,44660
+166,165,Albanian,14105,755,2110,225
+167,165,Armenian,21970,800,2350,380
+168,165,Balto-Slavic languages,303480,12435,28790,5120
+169,168,Baltic languages,2495,110,130,35
+170,169,Latvian,880,40,35,15
+171,169,Lithuanian,1615,70,90,20
+172,168,Slavic languages,300985,12320,28660,5090
+173,172,Belarusian,210,15,25,5
+174,172,Bulgarian,10310,265,580,95
+175,172,Czech,5680,235,300,95
+176,172,Macedonian,6100,115,575,25
+177,172,Polish,65145,1325,5680,450
+178,172,Russian,125785,6885,14045,3115
+179,172,Rusyn,290,10,20,5
+180,172,Serbo-Croatian,53150,1690,4090,575
+181,180,Bosnian,6475,175,655,50
+182,180,Croatian,14925,320,940,95
+183,180,Serbian,31115,1170,2460,425
+184,180,"Serbo-Croatian, n.i.e.",640,15,35,5
+185,172,Slovak,5015,260,460,100
+186,172,Slovene (Slovenian),1380,10,35,5
+187,172,Ukrainian,27825,1515,2835,620
+188,172,"Slavic languages, n.i.e.",95,0,15,0
+189,165,Celtic languages,560,60,45,20
+190,189,Irish,305,20,20,5
+191,189,Scottish Gaelic,110,20,15,10
+192,189,Welsh,95,15,10,5
+193,189,"Celtic languages, n.i.e.",45,0,0,0
+194,165,Germanic languages,140445,16400,12990,8000
+195,194,Frisian,270,15,60,5
+196,194,High German languages,103780,12880,9850,6465
+197,196,German,86815,9890,7010,4425
+198,196,Pennsylvania German,7270,1275,1025,875
+199,196,Swiss German,1750,55,45,20
+200,196,Yiddish,7950,1665,1770,1145
+201,194,Low Saxon-Low Franconian languages,33710,3390,2975,1475
+202,201,Afrikaans,6095,320,70,60
+203,201,Dutch,8095,455,310,190
+204,201,"Low German, n.o.s.",4965,720,580,335
+205,201,Low Saxon,485,70,65,30
+206,201,Plautdietsch,13845,1810,1940,860
+207,201,Vlaams (Flemish),220,0,10,5
+208,194,Scandinavian languages,1945,75,55,25
+209,208,Danish,615,20,10,10
+210,208,Icelandic,170,0,0,0
+211,208,Norwegian,260,10,20,5
+212,208,Swedish,890,45,25,15
+213,194,"Germanic languages, n.i.e.",745,50,45,35
+214,165,Greek,38300,545,5730,215
+215,165,Indo-Iranian languages,1167365,60800,148160,21265
+216,215,Indo-Aryan languages,962820,50140,124770,17320
+217,216,Assamese,215,5,5,0
+218,216,Bengali,56750,2715,3210,1000
+219,216,Gujarati,92005,4555,10415,1720
+220,216,Hindi,91925,4005,4905,1250
+221,216,Kacchi,3060,35,215,15
+222,216,Kashmiri,270,0,20,0
+223,216,Konkani,875,35,40,10
+224,216,Marathi,7460,570,315,200
+225,216,Nepali,16830,1250,2370,475
+226,216,Oriya languages,800,55,25,15
+227,226,Odia,525,40,15,10
+228,226,"Oriya, n.o.s.",275,10,10,5
+229,216,Punjabi (Panjabi),520385,25965,91795,9385
+230,216,Rohingya,410,65,125,35
+231,216,Sindhi,2110,120,125,35
+232,216,Sinhala (Sinhalese),9665,330,380,85
+233,216,Urdu,158035,10310,10555,3040
+234,216,"Indo-Aryan languages, n.i.e.",2015,115,280,50
+235,215,Iranian languages,204420,10645,23370,3940
+236,235,Baluchi,325,30,25,5
+237,235,Kurdish,10380,760,2075,325
+238,235,Parsi,280,10,30,0
+239,235,Pashto,13220,1380,1770,520
+240,235,Persian languages,179745,8420,19405,3065
+241,240,Dari,36190,2420,6925,1005
+242,240,Iranian Persian,125840,5045,10750,1865
+243,240,"Persian (Farsi), n.o.s.",17710,955,1730,205
+244,235,"Iranian languages, n.i.e.",470,35,70,15
+245,215,"Indo-Iranian languages, n.i.e.",120,20,20,5
+246,165,Italic (Romance) languages,577735,23465,84605,9430
+247,246,Catalan,375,20,15,5
+248,246,Italian,92755,555,19025,205
+249,246,Portuguese,118730,4910,21320,2000
+250,246,Romanian,48090,1570,3485,555
+251,246,Spanish,317365,16415,40690,6655
+252,246,"Italic (Romance) languages, n.i.e.",425,5,65,5
+253,165,"Indo-European languages, n.i.e.",190,15,20,10
+254,98,Japanese,20055,1315,2305,625
+255,98,Korean,125525,4910,17835,2305
+256,98,Mongolian,1045,80,80,25
+257,98,Niger-Congo languages,38605,2495,2200,725
+258,257,Akan (Twi),6000,200,140,30
+259,257,Bamanankan,560,50,20,10
+260,257,Edo,365,15,10,0
+261,257,Éwé,465,30,30,10
+262,257,"Fulah (Pular, Pulaar, Fulfulde)",1320,200,125,70
+263,257,Ga,260,5,10,5
+264,257,Ganda,555,15,10,5
+265,257,Gikuyu,110,0,0,0
+266,257,Igbo,1530,115,40,15
+267,257,Kinyarwanda (Rwanda),2725,140,275,60
+268,257,Lingala,1520,60,85,15
+269,257,Luba-Kasai,95,0,15,0
+270,257,Mòoré,65,10,10,5
+271,257,Mwani,160,5,5,5
+272,257,Ndebele,290,10,5,5
+273,257,Rundi (Kirundi),3780,165,290,75
+274,257,Shona,1035,30,5,5
+275,257,Soninke,230,25,15,10
+276,257,Sotho-Tswana languages,130,5,0,0
+277,257,Swahili,7055,655,705,230
+278,257,Wojenaka,295,35,30,15
+279,257,Wolof,1950,220,100,80
+280,257,Yoruba,5395,300,90,35
+281,257,"Niger-Congo languages, n.i.e.",2720,210,185,50
+282,98,Nilo-Saharan languages,3150,385,405,145
+283,282,Dinka,900,85,80,30
+284,282,Nuer,645,60,35,10
+285,282,"Nilo-Saharan languages, n.i.e.",1460,225,280,95
+286,282,"African, n.o.s.",140,5,5,0
+287,98,Sign languages,12160,1245,3720,420
+288,287,American Sign Language,8170,840,2555,305
+289,287,Quebec Sign Language,1470,65,370,20
+290,287,"Sign languages, n.i.e.",2520,335,790,100
+291,98,Sino-Tibetan languages,967965,34545,247625,15440
+292,291,Chinese languages,955685,33985,245445,15255
+293,292,Hakka,3630,45,1040,30
+294,292,Mandarin,530945,24720,118685,11085
+295,292,Min Dong,775,10,550,5
+296,292,"Min Nan (Chaochow, Teochow, Fukien, Taiwanese)",13940,295,3835,150
+297,292,Wu (Shanghainese),5755,105,1990,50
+298,292,Yue (Cantonese),393435,8670,117750,3875
+299,292,"Chinese, n.o.s.",6990,140,1515,55
+300,292,"Chinese languages, n.i.e.",225,0,85,0
+301,291,Tibeto-Burman languages,11990,535,2120,175
+302,301,Burmese,2075,60,240,15
+303,301,Kuki-Chin languages,660,50,80,5
+304,301,Karenic languages,3395,170,965,40
+305,304,S'gaw Karen,2955,135,875,40
+306,304,"Karenic languages, n.i.e.",440,30,90,0
+307,301,Tibetan,5390,235,750,110
+308,301,"Tibeto-Burman languages, n.i.e.",460,25,90,10
+309,291,"Sino-Tibetan languages, n.i.e.",285,20,55,0
+310,98,Tai-Kadai languages,10120,125,2005,45
+311,310,Lao,5955,40,1035,20
+312,310,Thai,3955,80,880,25
+313,310,"Tai-Kadai languages, n.i.e.",210,5,100,0
+314,98,Turkic languages,32490,2030,4040,905
+315,314,Azerbaijani,2205,130,280,60
+316,314,Kazakh,100,15,20,10
+317,314,Turkish,27970,1715,3480,765
+318,314,Uyghur,850,80,105,35
+319,314,Uzbek,950,75,115,25
+320,314,"Turkic languages, n.i.e.",405,20,45,5
+321,98,Uralic languages,18790,630,1995,265
+322,321,Estonian,620,25,20,5
+323,321,Finnish,1880,40,130,20
+324,321,Hungarian,16290,570,1845,240
+325,98,"Other languages, n.i.e.",390,30,60,10
+326,1,Multiple responses,1563340,85970,3995,505
+327,326,English and French,230955,16460,0,0
+328,326,English and non-official language(s),1123350,56815,0,0
+329,326,French and non-official language(s),125530,8115,0,0
+330,326,"English, French and non-official language(s)",56805,3370,0,0
+331,326,Multiple non-official languages,26700,1215,3995,505
